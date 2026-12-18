@@ -1,0 +1,2 @@
+[console_scripts]
+autoparts-generator = generator.cli:main
